@@ -1,0 +1,99 @@
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+.montserrat-bold {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+.fraunces {
+  font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: hsl(30, 38%, 92%);
+}
+.main-con{
+    background-color: white;
+    margin: 1rem;
+    width: 300px;
+    border-radius: 10px;
+}
+.mobile-img{
+    width: 300px;
+   border-top-left-radius: 10px;
+   border-top-right-radius: 10px;
+}
+.text-sec{
+    padding:  1.5rem;
+}
+.price {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 50px;
+  
+  margin: 10px 0;
+}
+.price h1 {
+  color: hsl(158, 36%, 37%); 
+  font-size: 26px; 
+  margin-top: 0; 
+  margin: 0 20px 0 0;
+  
+}
+.price p{
+  margin-top: 10px; 
+}
+
+button{
+  width: 100%;
+  height: 35px;
+  border-radius: 5px;
+  border: none;
+  display: flex;
+  justify-content: center;  /* centers horizontally */
+  align-items: center;      /* centers vertically */
+  gap: 8px;                 /* space between icon and text */
+  background-color: hsl(158, 36%, 37%);
+  color: white;
+  cursor: pointer;
+}
+.attribution{
+  min-width: 300px;
+}
+.desk-img{
+  display: none;
+}
+@media (min-width: 800px) {
+  .main-con{
+    display: flex;
+    flex-direction: row;
+    width: 500px;
+  }
+  .mobile-img{
+    display: none;
+  
+  }
+  .desk-img {
+    display: block;
+    width: 250px;
+    height: 100%;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+  }
+}
